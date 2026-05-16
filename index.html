@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আতানুর রহমান ডিজিটাল পোর্টাল</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: #f0f4f9; /* হালকা নীলচে গ্রে ব্যাকগ্রাউন্ড */
+            min-height: 100vh;
+        }
+        .header-title {
+            color: #2d3178; /* ছবির মতো গাঢ় নীল রঙ */
+            font-size: 3.5rem;
+            letter-spacing: -1px;
+        }
+        .search-container {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .search-input {
+            border: 2px solid #cbdcf7;
+            background: white;
+            transition: all 0.3s ease;
+        }
+        .search-input:focus {
+            box-shadow: 0 0 15px rgba(100, 149, 237, 0.2);
+            border-color: #3b82f6;
+        }
+        .section-header {
+            color: #2d3178;
+            font-weight: 700;
+        }
+        .card {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .icon-circle {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 12px;
+        }
+    </style>
+</head>
+<body class="py-12 px-4">
+
+    <div class="max-w-5xl mx-auto">
+        <!-- Header Section -->
+        <div class="text-center mb-10">
+            <h1 class="header-title font-bold mb-2">আতানুর রহমান ডিজিটাল পোর্টাল</h1>
+            <p class="text-gray-500 text-lg">আপনার প্রয়োজনীয় সকল ডকুমেন্ট এবং অ্যাপস এখন এক জায়গায়।</p>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="search-container mb-16 relative">
+            <div class="absolute inset-y-0 left-5 flex items-center pointer-events-none">
+                <i class="fas fa-search text-gray-400 text-lg"></i>
+            </div>
+            <input type="text" id="searchInput" 
+                placeholder="ডকুমেন্ট বা অ্যাপ খুঁজুন..." 
+                class="search-input w-full py-4 pl-14 pr-6 rounded-full text-lg outline-none">
+        </div>
+
+        <!-- Apps Section -->
+        <div class="mb-12">
+            <div class="flex items-center mb-8">
+                <div class="bg-indigo-600 p-2 rounded-lg mr-3">
+                    <i class="fas fa-th-large text-white"></i>
+                </div>
+                <h2 class="section-header text-2xl">প্রয়োজনীয় অ্যাপস (Apps)</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6" id="resourceContainer">
+                <!-- App 1 -->
+                <div class="card p-8 flex flex-col items-center justify-center text-center resource-item">
+                    <div class="icon-circle bg-blue-50 text-blue-500 text-3xl">
+                        <i class="fab fa-google-drive"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800">গুগল ড্রাইভ</h3>
+                    <p class="text-gray-400 mt-1">ফাইল ম্যানেজমেন্ট</p>
+                    <a href="https://drive.google.com/drive/folders/1h4oLyf1ac3c1Vxg-0WtJMyMlh-Z-rarL?usp=drive_link
+" target="_blank" class="mt-4 text-blue-600 font-medium">ওপেন করুন →</a>
+                </div>
+
+                <!-- App 2 -->
+                <div class="card p-8 flex flex-col items-center justify-center text-center resource-item">
+                    <div class="icon-circle bg-red-50 text-red-400 text-3xl">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800">জি-মেইল</h3>
+                    <p class="text-gray-400 mt-1">ইমেইল সার্ভিস</p>
+                    <a href="https://mail.google.com" target="_blank" class="mt-4 text-blue-600 font-medium">ওপেন করুন →</a>
+                </div>
+
+                <!-- Doc 1 -->
+                <div class="card p-8 flex flex-col items-center justify-center text-center resource-item">
+                    <div class="icon-circle bg-green-50 text-green-500 text-3xl">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800">আমার জীবনবৃত্তান্ত</h3>
+                    <p class="text-gray-400 mt-1">ডকুমেন্ট ফাইল</p>
+                    <a href="#" class="mt-4 text-blue-600 font-medium">ডাউনলোড করুন →</a>
+                </div>
+
+                <!-- Doc 2 -->
+                <div class="card p-8 flex flex-col items-center justify-center text-center resource-item">
+                    <div class="icon-circle bg-yellow-50 text-yellow-500 text-3xl">
+                        <i class="fas fa-passport"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800">এনআইডি কার্ড</h3>
+                    <p class="text-gray-400 mt-1">পরিচয়পত্র কপি</p>
+                    <a href="#" class="mt-4 text-blue-600 font-medium">লিংকে যান →</a>
+                </div>
+            </div>
+        </div>
+
+        <footer class="text-center text-gray-400 mt-20 pb-10">
+            <p>© <span id="year"></span> আমার ডিজিটাল হাব | সব ডকুমেন্ট এক ঠিকানায়</p>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Search logic
+        const searchInput = document.getElementById('searchInput');
+        const items = document.querySelectorAll('.resource-item');
+
+        searchInput.addEventListener('input', (e) => {
+            const term = e.target.value.toLowerCase();
+            items.forEach(item => {
+                const title = item.querySelector('h3').innerText.toLowerCase();
+                if (title.includes(term)) {
+                    item.style.display = 'flex';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
